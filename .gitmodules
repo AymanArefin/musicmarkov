@@ -1,0 +1,3 @@
+[submodule "nottingham-dataset"]
+	path = nottingham-dataset
+	url = https://github.com/jukedeck/nottingham-dataset.git
